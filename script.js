@@ -1,6 +1,7 @@
-// API base URL — currently points at the staging Cloud Run service.
-// Switch to the production URL when prod is live.
-const API_BASE = "https://chatbot-staging-4i3yzaaokq-ew.a.run.app";
+// API base URL — points at the production Cloud Run service.
+// Override locally to "https://chatbot-staging-4i3yzaaokq-ew.a.run.app"
+// to test against staging.
+const API_BASE = "https://chatbot-production-4i3yzaaokq-ew.a.run.app";
 
 const form = document.getElementById("query-form");
 const questionInput = document.getElementById("question");
