@@ -1,0 +1,201 @@
+:root {
+  --fg: #1c1c1c;
+  --fg-muted: #555;
+  --bg: #fafafa;
+  --bg-card: #fff;
+  --border: #d8d8d8;
+  --accent: #1d63ed; /* Docker blue-ish */
+  --grounded-bg: #e6f4ea;
+  --grounded-fg: #1e5d2c;
+  --refusal-bg: #fff4e0;
+  --refusal-fg: #8a4d00;
+  --error-bg: #fde7e7;
+  --error-fg: #8a1c1c;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: var(--fg-muted);
+}
+
+.subtitle a { color: var(--accent); }
+
+#query-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(29, 99, 237, 0.15);
+}
+
+button {
+  align-self: flex-start;
+  padding: 0.55rem 1.25rem;
+  font: inherit;
+  font-weight: 500;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+#status {
+  margin: 1rem 0;
+}
+
+#status-text {
+  margin: 0;
+  color: var(--fg-muted);
+  font-style: italic;
+}
+
+#status-text.error {
+  background: var(--error-bg);
+  color: var(--error-fg);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-style: normal;
+}
+
+#result {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.indicator {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.indicator.grounded {
+  background: var(--grounded-bg);
+  color: var(--grounded-fg);
+}
+
+.indicator.refusal {
+  background: var(--refusal-bg);
+  color: var(--refusal-fg);
+}
+
+#answer {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+details {
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--fg-muted);
+  user-select: none;
+}
+
+summary:hover {
+  color: var(--fg);
+}
+
+#citations {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+#citations li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+#citations li:last-child {
+  border-bottom: none;
+}
+
+#citations a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#citations a:hover { text-decoration: underline; }
+
+#citations .section {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+  margin-top: 0.15rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+
+footer a { color: var(--accent); }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  border: 0;
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Docker Docs Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Docker Docs Chatbot</h1>
+      <p class="subtitle">
+        Ask a question about the Docker
+        <a href="https://docs.docker.com/get-started/" target="_blank" rel="noopener">get-started</a>
+        documentation. Answers cite the source page and section.
+      </p>
+    </header>
+
+    <form id="query-form">
+      <label for="question" class="visually-hidden">Question</label>
+      <textarea
+        id="question"
+        name="question"
+        placeholder="What is a Dockerfile?"
+        rows="3"
+        autocomplete="off"
+        required
+      ></textarea>
+      <button type="submit" id="submit-btn">Ask</button>
+    </form>
+
+    <section id="status" hidden>
+      <p id="status-text" role="status"></p>
+    </section>
+
+    <section id="result" hidden aria-live="polite">
+      <div id="indicator" class="indicator" role="status"></div>
+      <article id="answer"></article>
+      <details id="citations-wrapper" hidden>
+        <summary>References</summary>
+        <ul id="citations"></ul>
+      </details>
+    </section>
+
+    <footer>
+      <p>
+        UI source:
+        <a href="https://github.com/josemcorderoc/docker-docs-rag-chatbot-ui" target="_blank" rel="noopener">
+          docker-docs-rag-chatbot-ui
+        </a>
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
